@@ -169,7 +169,7 @@ An end-to-end PDF summarization and Q&A web application capable of processing 20
 ## ✦ Contribution Snake
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/vaibhav16gupta05/vaibhav-gupta16/output/github-contribution-grid-snake.svg" alt="Snake Animation" width="100%" />
+  <img src="https://raw.githubusercontent.com/vaibhav-gupta16/vaibhav-gupta16/output/github-contribution-grid-snake.svg" alt="Snake Animation" width="100%" />
 </div>
 
 ---
