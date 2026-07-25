@@ -20,9 +20,9 @@
 </div>
 <br>
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=vaibhav16gupta05&style=for-the-badge&color=5a189a&label=PROFILE+VIEWS" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/vaibhav16gupta05?style=for-the-badge&color=7b2cbf&logo=github" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/vaibhav16gupta05?style=for-the-badge&color=9d4edd&logo=github" alt="Stars" />
+  <img src="https://komarev.com/ghpvc/?username=vaibhav-gupta16&style=for-the-badge&color=5a189a&label=PROFILE+VIEWS" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/vaibhav-gupta16?style=for-the-badge&color=7b2cbf&logo=github" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/vaibhav-gupta16?style=for-the-badge&color=9d4edd&logo=github" alt="Stars" />
 </div>
 
 ---
@@ -73,11 +73,11 @@ A full-stack travel listing platform engineered on MVC architecture with RESTful
 
 | Metric | Details |
 | :--- | :--- |
-| **Stack** | Node.js, Express, MongoDB Atlas, EJS, Bootstrap, Render[cite: 1] |
-| **Scale** | Global cloud deployment with environment-based production configurations[cite: 1] |
-| **Performance** | Highly optimized CRUD operations and review workflows[cite: 1] |
-| **Security** | Implemented secure user authentication and owner-based authorization[cite: 1] |
-| **Impact** | Delivered a responsive, polished UI enhancing usability and navigation; integrated Cloudinary for robust cloud image management[cite: 1] |
+| **Stack** | Node.js, Express, MongoDB Atlas, EJS, Bootstrap, Render |
+| **Scale** | Global cloud deployment with environment-based production configurations |
+| **Performance** | Highly optimized CRUD operations and review workflows |
+| **Security** | Implemented secure user authentication and owner-based authorization |
+| **Impact** | Delivered a responsive, polished UI enhancing usability and navigation; integrated Cloudinary for robust cloud image management |
 | **Repository** | [GitHub - WanderLust](#) |
 
 *Professional Explanation:* Designed to handle end-to-end booking workflows with persistent data storage via MongoDB Atlas, this platform leverages Bootstrap and Font Awesome for an enterprise-ready aesthetic.
@@ -90,11 +90,11 @@ An end-to-end PDF summarization and Q&A web application capable of processing 20
 
 | Metric | Details |
 | :--- | :--- |
-| **Stack** | Python, Streamlit, Groq API, FAISS[cite: 1] |
-| **Scale** | Processes large-scale documents (200+ pages) efficiently[cite: 1] |
-| **Performance** | Overcomes strict LLM context limits via intelligent semantic chunking and overlapping[cite: 1] |
-| **Security** | Includes localized PDF validation and isolated session state management[cite: 1] |
-| **Impact** | Delivers highly accurate RAG-based answers by fusing PyPDF2 and pdfplumber extraction techniques[cite: 1] |
+| **Stack** | Python, Streamlit, Groq API, FAISS |
+| **Scale** | Processes large-scale documents (200+ pages) efficiently |
+| **Performance** | Overcomes strict LLM context limits via intelligent semantic chunking and overlapping |
+| **Security** | Includes localized PDF validation and isolated session state management |
+| **Impact** | Delivers highly accurate RAG-based answers by fusing PyPDF2 and pdfplumber extraction techniques |
 | **Repository** | [GitHub - LLM Summarizer](#) |
 
 *Professional Explanation:* Built a high-performance Streamlit UI integrated with FAISS vector stores and sentence-transformers, orchestrating LLaMA 3.3-70B calls via the Groq API for near real-time summarization.
@@ -128,11 +128,25 @@ An end-to-end PDF summarization and Q&A web application capable of processing 20
 
 ---
 
+## ✦ Certifications
+
+<div align="center">
+  <img src="https://img.shields.io/badge/AWS-Certified_Cloud_Practitioner-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS" />
+  <img src="https://img.shields.io/badge/Oracle-Certified_Associate-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle" />
+  <br>
+  <img src="https://img.shields.io/badge/NPTEL-Elite_Certification-0052CC?style=for-the-badge&logo=nptel&logoColor=white" alt="NPTEL" />
+  <img src="https://img.shields.io/badge/Cisco-CCNA_Certified-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco" />
+</div>
+
+---
 
 ## ✦ Coding Profiles
 
 <div align="center">
-  <a href="https://leetcode.com/u/voqccSOhGN/"><img src="https://img.shields.io/badge/-LeetCode-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black" alt="LeetCode" /></a>
+  <a href="#"><img src="https://img.shields.io/badge/-LeetCode-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black" alt="LeetCode" /></a>
+  <a href="#"><img src="https://img.shields.io/badge/-GeeksforGeeks-298D46?style=for-the-badge&logo=GeeksforGeeks&logoColor=white" alt="GeeksforGeeks" /></a>
+  <a href="#"><img src="https://img.shields.io/badge/-HackerRank-2EC866?style=for-the-badge&logo=HackerRank&logoColor=white" alt="HackerRank" /></a>
+  <a href="#"><img src="https://img.shields.io/badge/-CodeChef-5B4638?style=for-the-badge&logo=CodeChef&logoColor=white" alt="CodeChef" /></a>
 </div>
 
 ---
