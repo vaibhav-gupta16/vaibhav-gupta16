@@ -13,10 +13,10 @@
 </div>
 <br>
 <div align="center">
-  <a href="https://github.com/vaibhav16gupta05"><img src="https://img.shields.io/badge/Portfolio-Explore-3c096c?style=for-the-badge&logo=web&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://github.com/vaibhav-gupta16"><img src="https://img.shields.io/badge/Portfolio-Explore-3c096c?style=for-the-badge&logo=web&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:vaibhav16gupta05@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/vaibhav16gupta05"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://github.com/vaibhav-gupta16"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </div>
 <br>
 <div align="center">
@@ -128,25 +128,11 @@ An end-to-end PDF summarization and Q&A web application capable of processing 20
 
 ---
 
-## ✦ Certifications
-
-<div align="center">
-  <img src="https://img.shields.io/badge/AWS-Certified_Cloud_Practitioner-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS" />
-  <img src="https://img.shields.io/badge/Oracle-Certified_Associate-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle" />
-  <br>
-  <img src="https://img.shields.io/badge/NPTEL-Elite_Certification-0052CC?style=for-the-badge&logo=nptel&logoColor=white" alt="NPTEL" />
-  <img src="https://img.shields.io/badge/Cisco-CCNA_Certified-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco" />
-</div>
-
----
 
 ## ✦ Coding Profiles
 
 <div align="center">
-  <a href="#"><img src="https://img.shields.io/badge/-LeetCode-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black" alt="LeetCode" /></a>
-  <a href="#"><img src="https://img.shields.io/badge/-GeeksforGeeks-298D46?style=for-the-badge&logo=GeeksforGeeks&logoColor=white" alt="GeeksforGeeks" /></a>
-  <a href="#"><img src="https://img.shields.io/badge/-HackerRank-2EC866?style=for-the-badge&logo=HackerRank&logoColor=white" alt="HackerRank" /></a>
-  <a href="#"><img src="https://img.shields.io/badge/-CodeChef-5B4638?style=for-the-badge&logo=CodeChef&logoColor=white" alt="CodeChef" /></a>
+  <a href="https://leetcode.com/u/voqccSOhGN/"><img src="https://img.shields.io/badge/-LeetCode-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black" alt="LeetCode" /></a>
 </div>
 
 ---
@@ -154,12 +140,12 @@ An end-to-end PDF summarization and Q&A web application capable of processing 20
 ## ✦ GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=vaibhav16gupta05&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D001A&title_color=9D4EDD&icon_color=7B2CBF&text_color=E0AAFF" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=vaibhav16gupta05&theme=tokyonight&hide_border=true&background=0D001A&ring=7B2CBF&fire=9D4EDD&currStreakLabel=9D4EDD" alt="GitHub Streak" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=vaibhav-gupta16&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D001A&title_color=9D4EDD&icon_color=7B2CBF&text_color=E0AAFF" alt="GitHub Stats" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=vaibhav-gupta16&theme=tokyonight&hide_border=true&background=0D001A&ring=7B2CBF&fire=9D4EDD&currStreakLabel=9D4EDD" alt="GitHub Streak" width="48%" />
 </div>
 <br>
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vaibhav16gupta05&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D001A&title_color=9D4EDD&text_color=E0AAFF" alt="Top Languages" width="60%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vaibhav-gupta16&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D001A&title_color=9D4EDD&text_color=E0AAFF" alt="Top Languages" width="60%" />
 </div>
 
 ---
@@ -167,7 +153,7 @@ An end-to-end PDF summarization and Q&A web application capable of processing 20
 ## ✦ GitHub Trophies
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=vaibhav16gupta05&theme=onedark&no-frame=true&no-bg=true&margin-w=15" alt="GitHub Trophies" />
+  <img src="https://github-profile-trophy.vercel.app/?username=vaibhav-gupta16&theme=onedark&no-frame=true&no-bg=true&margin-w=15" alt="GitHub Trophies" />
 </div>
 
 ---
@@ -175,7 +161,7 @@ An end-to-end PDF summarization and Q&A web application capable of processing 20
 ## ✦ Contribution Activity
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vaibhav16gupta05&theme=react-dark&bg_color=0D001A&color=9D4EDD&line=7B2CBF&point=FFFFFF&hide_border=true" alt="Contribution Graph" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vaibhav-gupta16&theme=react-dark&bg_color=0D001A&color=9D4EDD&line=7B2CBF&point=FFFFFF&hide_border=true" alt="Contribution Graph" width="100%" />
 </div>
 
 ---
@@ -183,7 +169,7 @@ An end-to-end PDF summarization and Q&A web application capable of processing 20
 ## ✦ Contribution Snake
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/vaibhav16gupta05/vaibhav16gupta05/output/github-contribution-grid-snake.svg" alt="Snake Animation" width="100%" />
+  <img src="https://raw.githubusercontent.com/vaibhav16gupta05/vaibhav-gupta16/output/github-contribution-grid-snake.svg" alt="Snake Animation" width="100%" />
 </div>
 
 ---
