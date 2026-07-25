@@ -142,7 +142,7 @@ An end-to-end PDF summarization and Q&A web application capable of processing 20
 ## ✦ Coding Profiles
 
 <div align="center">
-  <a href="#"><img src="https://img.shields.io/badge/-LeetCode-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black" alt="LeetCode" /></a>
+  <a href="https://leetcode.com/u/voqccSOhGN/"><img src="https://img.shields.io/badge/-LeetCode-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black" alt="LeetCode" /></a>
 </div>
 
 ---
