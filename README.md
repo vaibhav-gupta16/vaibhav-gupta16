@@ -147,43 +147,6 @@ An end-to-end PDF summarization and Q&A web application capable of processing 20
 
 ---
 
-## ✦ GitHub Analytics
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=vaibhav-gupta16&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D001A&title_color=9D4EDD&icon_color=7B2CBF&text_color=E0AAFF" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=vaibhav-gupta16&theme=tokyonight&hide_border=true&background=0D001A&ring=7B2CBF&fire=9D4EDD&currStreakLabel=9D4EDD" alt="GitHub Streak" width="48%" />
-</div>
-<br>
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vaibhav-gupta16&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D001A&title_color=9D4EDD&text_color=E0AAFF" alt="Top Languages" width="60%" />
-</div>
-
----
-
-## ✦ GitHub Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=vaibhav-gupta16&theme=onedark&no-frame=true&no-bg=true&margin-w=15" alt="GitHub Trophies" />
-</div>
-
----
-
-## ✦ Contribution Activity
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vaibhav-gupta16&theme=react-dark&bg_color=0D001A&color=9D4EDD&line=7B2CBF&point=FFFFFF&hide_border=true" alt="Contribution Graph" width="100%" />
-</div>
-
----
-
-## ✦ Contribution Snake
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/vaibhav-gupta16/vaibhav-gupta16/output/github-contribution-grid-snake.svg" alt="Snake Animation" width="100%" />
-</div>
-
----
-
 ## ✦ Current Focus
 
 ```yaml
