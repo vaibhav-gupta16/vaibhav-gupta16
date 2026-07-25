@@ -131,22 +131,18 @@ An end-to-end PDF summarization and Q&A web application capable of processing 20
 ## ✦ Certifications
 
 <div align="center">
-  <img src="https://img.shields.io/badge/AWS-Certified_Cloud_Practitioner-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS" />
-  <img src="https://img.shields.io/badge/Oracle-Certified_Associate-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle" />
-  <br>
-  <img src="https://img.shields.io/badge/NPTEL-Elite_Certification-0052CC?style=for-the-badge&logo=nptel&logoColor=white" alt="NPTEL" />
-  <img src="https://img.shields.io/badge/Cisco-CCNA_Certified-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco" />
+  <a href="https://courses.ibmcep.cognitiveclass.ai/certificates/5b2af0deb8c648d2ba17b7111dfd636f">
+    <img src="https://img.shields.io/badge/IBM-DevOps,_Agile_%26_Design_Thinking-054ADA?style=for-the-badge&logo=ibm&logoColor=white" alt="IBM DevOps Agile and Design Thinking" />
+  </a>
 </div>
 
 ---
+
 
 ## ✦ Coding Profiles
 
 <div align="center">
   <a href="#"><img src="https://img.shields.io/badge/-LeetCode-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black" alt="LeetCode" /></a>
-  <a href="#"><img src="https://img.shields.io/badge/-GeeksforGeeks-298D46?style=for-the-badge&logo=GeeksforGeeks&logoColor=white" alt="GeeksforGeeks" /></a>
-  <a href="#"><img src="https://img.shields.io/badge/-HackerRank-2EC866?style=for-the-badge&logo=HackerRank&logoColor=white" alt="HackerRank" /></a>
-  <a href="#"><img src="https://img.shields.io/badge/-CodeChef-5B4638?style=for-the-badge&logo=CodeChef&logoColor=white" alt="CodeChef" /></a>
 </div>
 
 ---
