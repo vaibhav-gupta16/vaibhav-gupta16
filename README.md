@@ -2,7 +2,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=7b2cbf&height=200&section=header&text=Vaibhav%20Gupta&fontSize=70&fontAlignY=35&animation=fadeIn&fontColor=ffffff&desc=Software%20Engineer%20%7C%20AI/ML%20%7C%20Full%20Stack&descAlignY=55&descSize=20" alt="Vaibhav Gupta Header Banner" width="100%"/>
   <br>
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1000&color=9D4EDD&center=true&vCenter=true&width=600&lines=Enterprise+Software+Engineer;AI+%26+Machine+Learning+Developer;Full+Stack+Product+Engineer;Building+Scalable+Architectures" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1000&color=9D4EDD&center=true&vCenter=true&width=600&lines=Software+Engineer;AI+%26+Machine+Learning+Developer;Full+Stack+Product+Engineer;Building+Scalable+Architectures" alt="Typing SVG" />
   </a>
 </div>
 
