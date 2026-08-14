@@ -294,45 +294,11 @@ vmAgent combines a Java simulation environment with a Python reinforcement-learn
 
 <div align="center">
 
-<a href="https://www.ibm.com/">
+<a href="[https://www.ibm.com/](https://courses.ibmcep.cognitiveclass.ai/certificates/5b2af0deb8c648d2ba17b7111dfd636f)">
 <img src="https://img.shields.io/badge/IBM-DevOps%20%7C%20Agile%20%7C%20Design%20Thinking-054ADA?style=for-the-badge&logo=ibm&logoColor=white" alt="IBM DevOps Agile Design Thinking"/>
 </a>
 
 </div>
-
-### AWS
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/AWS-Not%20Listed%20in%20Current%20Resume-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS"/>
-
-</div>
-
-### Oracle
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Oracle-Not%20Listed%20in%20Current%20Resume-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle"/>
-
-</div>
-
-### NPTEL
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/NPTEL-Not%20Listed%20in%20Current%20Resume-7b2cbf?style=for-the-badge&logo=academia&logoColor=white" alt="NPTEL"/>
-
-</div>
-
-### Cisco
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Cisco-Not%20Listed%20in%20Current%20Resume-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco"/>
-
-</div>
-
----
 
 ## ✦ Coding Profiles
 
@@ -341,81 +307,9 @@ vmAgent combines a Java simulation environment with a Python reinforcement-learn
 <a href="https://leetcode.com/u/voqccSOhGN/">
   <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
 </a>
-
-<a href="https://www.geeksforgeeks.org/">
-  <img src="https://img.shields.io/badge/GeeksforGeeks-Profile-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks"/>
-</a>
-
-<a href="https://www.hackerrank.com/">
-  <img src="https://img.shields.io/badge/HackerRank-Profile-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black" alt="HackerRank"/>
-</a>
-
-<a href="https://www.codechef.com/">
-  <img src="https://img.shields.io/badge/CodeChef-Profile-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"/>
-</a>
-
 </div>
 
 ---
-
-## ✦ GitHub Analytics
-
-<div align="center">
-
-<a href="https://github.com/vaibhav-gupta16">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=vaibhav-gupta16&show_icons=true&hide_border=true&bg_color=0D1117&title_color=9D4EDD&icon_color=7B2CBF&text_color=FFFFFF&include_all_commits=true&count_private=true" alt="GitHub Stats"/>
-</a>
-
-<a href="https://github.com/vaibhav-gupta16">
-  <img height="180" src="https://streak-stats.demolab.com?user=vaibhav-gupta16&theme=transparent&hide_border=true&background=0D1117&ring=9D4EDD&fire=7B2CBF&currStreakLabel=9D4EDD&sideLabels=FFFFFF&dates=888888&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Streak"/>
-</a>
-
-</div>
-
-<br>
-
-<div align="center">
-
-<a href="https://github.com/vaibhav-gupta16">
-  <img height="190" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vaibhav-gupta16&layout=compact&hide_border=true&bg_color=0D1117&title_color=9D4EDD&text_color=FFFFFF&langs_count=10" alt="Top Languages"/>
-</a>
-
-</div>
-
----
-
-## ✦ GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=vaibhav-gupta16&theme=onestar&no-bg=true&no-frame=true&row=1&column=7&margin-w=10&margin-h=10" alt="GitHub Trophies"/>
-
-</div>
-
----
-
-## ✦ Contribution Activity
-
-<div align="center">
-
-<a href="https://github.com/vaibhav-gupta16">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vaibhav-gupta16&bg_color=0D1117&color=FFFFFF&line=9D4EDD&point=FFFFFF&area=true&area_color=3C096C&hide_border=true&radius=12" alt="GitHub Activity Graph" width="95%"/>
-</a>
-
-</div>
-
----
-
-## ✦ Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/vaibhav-gupta16/vaibhav-gupta16/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake"/>
-
-</div>
-
----
-
 ## ✦ Current Focus
 
 ```yaml
