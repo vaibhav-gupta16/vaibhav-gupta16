@@ -294,7 +294,7 @@ vmAgent combines a Java simulation environment with a Python reinforcement-learn
 
 <div align="center">
 
-<a href="[https://www.ibm.com/](https://courses.ibmcep.cognitiveclass.ai/certificates/5b2af0deb8c648d2ba17b7111dfd636f)">
+<a href="https://courses.ibmcep.cognitiveclass.ai/certificates/5b2af0deb8c648d2ba17b7111dfd636f">
 <img src="https://img.shields.io/badge/IBM-DevOps%20%7C%20Agile%20%7C%20Design%20Thinking-054ADA?style=for-the-badge&logo=ibm&logoColor=white" alt="IBM DevOps Agile Design Thinking"/>
 </a>
 
